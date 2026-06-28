@@ -1,0 +1,6 @@
+{
+  "name": "Compass Level Pro",
+  "description": "Professional compass and bubble level tool",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
